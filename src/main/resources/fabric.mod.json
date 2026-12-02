@@ -1,0 +1,21 @@
+
+{
+  "schemaVersion": 1,
+  "id": "unlimitedstack",
+  "version": "${version}",
+  "name": "Unlimited Stack",
+  "description": "Increases Minecraft item stack limits.",
+  "authors": ["Voyager"],
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.voyager.unlimitedstack.UnlimitedStack"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.14.0",
+    "minecraft": "1.18.2",
+    "java": ">=17",
+    "fabric-api": "*"
+  }
+}
